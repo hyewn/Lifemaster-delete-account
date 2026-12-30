@@ -1,3 +1,3 @@
-# lifemaster-delete-account
+# Lifemaster-delete-account
 
-lifemaster 회원탈퇴 안내 URL
+Lifemaster 회원탈퇴 안내 URL
